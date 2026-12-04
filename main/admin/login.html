@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin sign in · lyvork</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#070915">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+
+  <script>
+    (function () {
+      try { var t = localStorage.getItem('lw-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-bs-theme', t); } catch (e) {}
+      document.documentElement.classList.add('js');
+      try { if (sessionStorage.getItem('lw-portal')) document.documentElement.classList.add('portal-in'); } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="auth-body" data-page="login">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="lwGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B45F5"/>
+      <stop offset=".52" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1EBBE8"/>
+    </linearGradient>
+  </defs>
+  <symbol id="lw-mark" viewBox="0 0 1024 1024">
+    <rect width="1024" height="1024" rx="240" fill="url(#lwGrad)"/>
+    <path d="M805 243 L652 447 L520 700" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M345 243 V729 H717" fill="none" stroke="#fff" stroke-width="90" stroke-linejoin="round"/>
+    <circle cx="345" cy="243" r="70" fill="#fff"/>
+    <circle cx="717" cy="729" r="70" fill="#fff"/>
+    <circle cx="805" cy="243" r="57" fill="#fff" fill-opacity=".92"/>
+    <circle cx="652" cy="447" r="38" fill="#fff"/>
+  </symbol>
+</svg>
+
+<div class="auth-shell">
+
+  <!-- ============ BRAND PANEL ============ -->
+  <aside class="auth-brand" aria-hidden="true">
+    <canvas id="authCanvas" class="auth-canvas"></canvas>
+    <div class="auth-glow a"></div>
+    <div class="auth-glow b"></div>
+
+    <div class="auth-brand-inner">
+      <a class="brand brand-light" href="../index.html" tabindex="-1">
+        <svg class="brand-mark"><use href="#lw-mark"/></svg>
+        <span class="brand-word">lyvork</span>
+      </a>
+
+      <div class="auth-brand-copy" data-in>
+        <span class="auth-pill"><i class="bi bi-shield-lock"></i> Admin console</span>
+        <h1>Welcome back to<br><span>lyvork HQ.</span></h1>
+        <p>Manage enquiries, projects and quotes from one secure place.</p>
+      </div>
+
+      <div class="auth-chips" data-in>
+        <div class="auth-chip c1">
+          <span class="ac-icon"><i class="bi bi-inbox"></i></span>
+          <div><strong>New enquiries</strong><small>Check them in your dashboard</small></div>
+        </div>
+        <div class="auth-chip c2">
+          <span class="ac-icon green"><i class="bi bi-activity"></i></span>
+          <div><strong>All systems online</strong><small>Website · Forms · Hosting</small></div>
+        </div>
+        <div class="auth-chip c3">
+          <span class="ac-icon"><i class="bi bi-calculator"></i></span>
+          <div><strong>Quotes</strong><small>Track estimates sent by visitors</small></div>
+        </div>
+      </div>
+
+      <div class="auth-brand-foot">
+        <span><i class="bi bi-lock-fill"></i> Encrypted connection</span>
+        <span>© <span class="js-year">2026</span> lyvork</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============ FORM PANEL ============ -->
+  <main class="auth-main">
+    <div class="auth-topbar">
+      <a href="../index.html" class="auth-back" data-admin-portal data-portal-caption="Back to the lyvork website"><i class="bi bi-arrow-left"></i> Back to website</a>
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme">
+        <i class="bi bi-sun"></i><i class="bi bi-moon-stars"></i>
+      </button>
+    </div>
+
+    <div class="auth-center">
+      <div class="auth-card-wrap" id="authCard">
+        <div class="auth-flip">
+
+          <!-- Sign in -->
+          <section class="auth-face auth-front" id="faceLogin" aria-labelledby="loginTitle">
+            <a class="brand auth-mobile-brand" href="../index.html">
+              <svg class="brand-mark" aria-hidden="true"><use href="#lw-mark"/></svg>
+              <span class="brand-word">lyvork</span>
+            </a>
+            <div class="auth-head">
+              <span class="eyebrow">Admin area</span>
+              <h2 id="loginTitle">Sign in to your account</h2>
+              <p>Enter your admin email and password to continue.</p>
+            </div>
+
+            <div class="auth-setup" id="setupBanner" hidden>
+              <i class="bi bi-plug"></i>
+              <div><strong>Login isn't connected yet</strong><span>Add your Firebase settings in <code>assets/js/firebase-config.js</code> to enable sign in.</span></div>
+            </div>
+
+            <div class="auth-alert" id="loginAlert" role="alert" hidden></div>
+
+            <form id="loginForm" novalidate>
+              <div class="lw-field auth-field">
+                <i class="bi bi-envelope field-icon" aria-hidden="true"></i>
+                <input type="email" class="form-control" id="loginEmail" name="email" placeholder=" " autocomplete="username" required>
+                <label for="loginEmail">Email address</label>
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+
+              <div class="lw-field auth-field">
+                <i class="bi bi-key field-icon" aria-hidden="true"></i>
+                <input type="password" class="form-control" id="loginPassword" name="password" placeholder=" " autocomplete="current-password" required minlength="6">
+                <label for="loginPassword">Password</label>
+                <button type="button" class="pw-toggle" id="pwToggle" aria-label="Show password" aria-pressed="false"><i class="bi bi-eye"></i></button>
+                <div class="invalid-feedback">Please enter your password.</div>
+              </div>
+              <p class="caps-warn" id="capsWarn" hidden><i class="bi bi-capslock-fill"></i> Caps Lock is on</p>
+
+              <div class="auth-row">
+                <label class="lw-check">
+                  <input type="checkbox" id="rememberMe" checked>
+                  <span class="box"><i class="bi bi-check"></i></span>
+                  Keep me signed in
+                </label>
+                <button type="button" class="auth-link" id="toReset">Forgot password?</button>
+              </div>
+
+              <button type="submit" class="btn-lw btn-lg-lw w-100 justify-content-center auth-submit" id="loginBtn">
+                <span class="s-idle">Sign in <i class="bi bi-arrow-right"></i></span>
+                <span class="s-busy"><span class="spinner-border spinner-border-sm"></span> Signing in…</span>
+                <span class="s-done"><i class="bi bi-check2-circle"></i> Welcome back!</span>
+              </button>
+            </form>
+
+            <div class="auth-secure"><i class="bi bi-shield-check"></i> Secured by Firebase Authentication</div>
+          </section>
+
+          <!-- Reset password -->
+          <section class="auth-face auth-back-face" id="faceReset" aria-labelledby="resetTitle" inert>
+            <button type="button" class="icon-btn auth-return" id="toLogin" aria-label="Back to sign in"><i class="bi bi-arrow-left"></i></button>
+            <div class="auth-head">
+              <div class="auth-reset-icon"><i class="bi bi-envelope-paper-heart"></i></div>
+              <h2 id="resetTitle">Reset your password</h2>
+              <p>Enter your admin email and we'll send you a secure link to set a new password.</p>
+            </div>
+
+            <div class="auth-alert" id="resetAlert" role="alert" hidden></div>
+
+            <form id="resetForm" novalidate>
+              <div class="lw-field auth-field">
+                <i class="bi bi-envelope field-icon" aria-hidden="true"></i>
+                <input type="email" class="form-control" id="resetEmail" name="email" placeholder=" " autocomplete="username" required>
+                <label for="resetEmail">Email address</label>
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+              <button type="submit" class="btn-lw btn-lg-lw w-100 justify-content-center auth-submit" id="resetBtn">
+                <span class="s-idle">Send reset link <i class="bi bi-send"></i></span>
+                <span class="s-busy"><span class="spinner-border spinner-border-sm"></span> Sending…</span>
+                <span class="s-done"><i class="bi bi-check2-circle"></i> Link sent</span>
+              </button>
+            </form>
+            <button type="button" class="auth-link mt-4 mx-auto d-block" id="toLogin2"><i class="bi bi-arrow-left"></i> Back to sign in</button>
+          </section>
+
+        </div>
+      </div>
+    </div>
+
+    <p class="auth-foot-note"><i class="bi bi-info-circle"></i> This area is for authorised lyvork staff only.</p>
+  </main>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="../assets/js/firebase-config.js"></script>
+<script src="../assets/js/portal.js"></script>
+<script src="../assets/js/admin-auth.js"></script>
+</body>
+</html>
