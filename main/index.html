@@ -1,0 +1,1132 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lyvork — Websites, Online Stores &amp; Custom Tech for Growing Businesses</title>
+  <meta name="description" content="lyvork designs and builds fast, modern business websites, online stores, redesigns and custom technology solutions for growing businesses in India and worldwide.">
+  <meta name="theme-color" content="#070915">
+
+  <!-- Social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="lyvork — Websites that grow your business">
+  <meta property="og:description" content="Business websites, online stores, redesigns, maintenance and custom technology solutions.">
+  <meta property="og:image" content="assets/img/lyvork-icon.png">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/img/lyvork-icon.png">
+
+  <!-- Apply saved theme before paint (prevents flash) -->
+  <script>
+    (function () {
+      try { var t = localStorage.getItem('lw-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-bs-theme', t); } catch (e) {}
+      document.documentElement.classList.add('js');
+      try { if (sessionStorage.getItem('lw-portal')) document.documentElement.classList.add('portal-in'); } catch (e) {}
+    })();
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Libraries -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "lyvork",
+    "description": "Business websites, online stores, website redesign, maintenance and custom technology solutions.",
+    "email": "adminlyvork@gmail.com",
+    "telephone": "+91 90427 02919",
+    "areaServed": "IN",
+    "priceRange": "₹₹"
+  }
+  </script>
+</head>
+<body>
+
+<!-- Logo mark (reused everywhere via <use>) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="lwGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B45F5"/>
+      <stop offset=".52" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1EBBE8"/>
+    </linearGradient>
+  </defs>
+  <symbol id="lw-mark" viewBox="0 0 1024 1024">
+    <rect width="1024" height="1024" rx="240" fill="url(#lwGrad)"/>
+    <path d="M805 243 L652 447 L520 700" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M345 243 V729 H717" fill="none" stroke="#fff" stroke-width="90" stroke-linejoin="round"/>
+    <circle cx="345" cy="243" r="70" fill="#fff"/>
+    <circle cx="717" cy="729" r="70" fill="#fff"/>
+    <circle cx="805" cy="243" r="57" fill="#fff" fill-opacity=".92"/>
+    <circle cx="652" cy="447" r="38" fill="#fff"/>
+  </symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader-inner">
+    <svg class="pl-mark" viewBox="0 0 1024 1024">
+      <rect class="pl-bg" width="1024" height="1024" rx="240" fill="url(#lwGrad)"/>
+      <path class="pl-line" d="M805 243 L652 447 L520 700" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="pl-l" d="M345 243 V729 H717" fill="none" stroke="#fff" stroke-width="90" stroke-linejoin="round"/>
+      <circle class="pl-dot" cx="345" cy="243" r="70" fill="#fff"/>
+      <circle class="pl-dot" cx="717" cy="729" r="70" fill="#fff"/>
+      <circle class="pl-dot" cx="805" cy="243" r="57" fill="#fff"/>
+      <circle class="pl-dot" cx="652" cy="447" r="38" fill="#fff"/>
+    </svg>
+    <div class="pl-word" data-cfg="brand.name">lyvork</div>
+  </div>
+</div>
+
+<!-- Scroll progress -->
+<div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="lw-nav" id="nav">
+  <nav class="container nav-inner" aria-label="Main">
+    <a class="brand" href="#top" aria-label="lyvork home">
+      <svg class="brand-mark" aria-hidden="true"><use href="#lw-mark"/></svg>
+      <span class="brand-word" data-cfg="brand.name">lyvork</span>
+    </a>
+
+    <ul class="nav-links d-none d-lg-flex">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why us</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#quote">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="admin-switch d-none d-sm-inline-flex" type="button" role="switch" aria-checked="false" aria-label="Switch to admin login" data-tip="Admin login" data-admin-portal data-href="admin/login.html" data-portal-caption="Opening admin console…">
+        <span class="as-track" aria-hidden="true"><i class="bi bi-globe2"></i><i class="bi bi-shield-lock"></i><span class="as-knob"><i class="bi bi-lock-fill"></i></span></span>
+        <span class="as-label d-none d-xl-inline">Admin</span>
+      </button>
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme">
+        <i class="bi bi-sun"></i><i class="bi bi-moon-stars"></i>
+      </button>
+      <a href="#contact" class="btn-lw btn-sm-lw d-none d-sm-inline-flex" data-magnetic><span data-cfg="nav.cta">Start a project</span> <i class="bi bi-arrow-up-right"></i></a>
+      <button class="icon-btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Open menu">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile menu -->
+<div class="offcanvas offcanvas-end lw-offcanvas" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+  <div class="offcanvas-header">
+    <a class="brand" href="#top" id="mobileMenuLabel">
+      <svg class="brand-mark" aria-hidden="true"><use href="#lw-mark"/></svg>
+      <span class="brand-word" data-cfg="brand.name">lyvork</span>
+    </a>
+    <button type="button" class="icon-btn" data-bs-dismiss="offcanvas" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="mobile-links">
+      <li><a href="#services"><span>01</span>Services</a></li>
+      <li><a href="#why"><span>02</span>Why us</a></li>
+      <li><a href="#process"><span>03</span>Process</a></li>
+      <li><a href="#work"><span>04</span>Work</a></li>
+      <li><a href="#quote"><span>05</span>Pricing</a></li>
+      <li><a href="#faq"><span>06</span>FAQ</a></li>
+      <li><a href="#contact"><span>07</span>Contact</a></li>
+    </ul>
+    <button class="mobile-admin" type="button" role="switch" aria-checked="false" data-admin-portal data-href="admin/login.html" data-portal-caption="Opening admin console…">
+      <span><i class="bi bi-shield-lock"></i> Admin login</span>
+      <span class="as-track" aria-hidden="true"><i class="bi bi-globe2"></i><i class="bi bi-shield-lock"></i><span class="as-knob"><i class="bi bi-lock-fill"></i></span></span>
+    </button>
+    <div class="mobile-contact">
+      <a href="https://wa.me/919042702919" data-cfg-href="wa" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> <span data-cfg="contact.phoneDisplay">+91 90427 02919</span></a>
+      <a href="mailto:adminlyvork@gmail.com" data-cfg-href="mail"><i class="bi bi-envelope"></i> <span data-cfg="contact.email">adminlyvork@gmail.com</span></a>
+    </div>
+    <a href="#contact" class="btn-lw w-100 justify-content-center"><span data-cfg="nav.cta">Start a project</span> <i class="bi bi-arrow-up-right"></i></a>
+  </div>
+</div>
+
+<main id="main" tabindex="-1">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-glow g1" aria-hidden="true"></div>
+  <div class="hero-glow g2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <div class="container position-relative">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-6 hero-copy">
+        <a href="#contact" class="hero-badge" data-hero data-cfg-show="hero.showBadge">
+          <span class="pulse-dot"></span>
+          <span data-cfg="hero.badge">Available for new projects</span>
+          <span class="badge-cta"><span data-cfg="hero.badgeCta">Book a free call</span> <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <h1 class="hero-title" data-cfg-list="heroTitle">
+          <span class="line"><span>We build websites</span></span>
+          <span class="line"><span>that <span class="text-grad">grow</span> your</span></span>
+          <span class="line"><span>business.</span></span>
+        </h1>
+
+        <p class="hero-typed" data-hero>
+          <span class="typed-label" data-cfg="hero.typedLabel">We do</span>
+          <span class="typed-text" id="typed">Business Websites</span><span class="caret" aria-hidden="true"></span>
+        </p>
+
+        <p class="hero-lead" data-hero data-cfg="hero.lead">
+          lyvork designs and builds fast, beautiful websites and online stores for growing businesses,
+          from the first sketch to launch day and beyond.
+        </p>
+
+        <div class="hero-ctas" data-hero>
+          <a href="#quote" class="btn-lw btn-lg-lw" data-magnetic><span data-cfg="hero.cta1">Get an instant quote</span> <i class="bi bi-arrow-up-right"></i></a>
+          <a href="#work" class="btn-ghost-lw btn-lg-lw" data-cfg="hero.cta2">See our work</a>
+        </div>
+
+        <div class="hero-trust" data-hero>
+          <div class="avatar-stack" aria-hidden="true">
+            <span style="--c1:#5B45F5;--c2:#3B82F6">PR</span>
+            <span style="--c1:#3B82F6;--c2:#1EBBE8">AM</span>
+            <span style="--c1:#1EBBE8;--c2:#22D3A6">SK</span>
+            <span style="--c1:#8B5CF6;--c2:#5B45F5">FN</span>
+          </div>
+          <div>
+            <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> <strong data-cfg="hero.rating">4.9/5</strong></div>
+            <small data-cfg="hero.trust">Trusted by 50+ growing businesses</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="hero-visual" id="heroVisual" aria-hidden="true">
+          <div class="mock-glow"></div>
+          <div class="mock-browser" data-depth="0.35">
+            <div class="mb-top">
+              <span></span><span></span><span></span>
+              <div class="mb-url"><i class="bi bi-lock-fill"></i> yourbrand.in</div>
+            </div>
+            <div class="mb-body">
+              <div class="mb-nav mb-piece">
+                <div class="mb-logo"></div>
+                <div class="mb-links"><i></i><i></i><i></i><i></i></div>
+                <div class="mb-btn"></div>
+              </div>
+              <div class="mb-hero">
+                <div class="mb-hero-text">
+                  <div class="sk lg grad mb-piece" style="--w:88%"></div>
+                  <div class="sk lg mb-piece" style="--w:64%"></div>
+                  <div class="sk mb-piece" style="--w:92%"></div>
+                  <div class="sk mb-piece" style="--w:74%"></div>
+                  <div class="mb-cta-row mb-piece"><span class="mb-cta"></span><span class="mb-cta ghost"></span></div>
+                </div>
+                <div class="mb-hero-img mb-piece">
+                  <div class="mb-orb"></div>
+                  <div class="mb-orb o2"></div>
+                </div>
+              </div>
+              <div class="mb-cards">
+                <div class="mb-card mb-piece"><div class="mb-card-img" style="--c1:#5B45F5;--c2:#8B5CF6"></div><div class="sk" style="--w:70%"></div><div class="sk sm" style="--w:40%"></div></div>
+                <div class="mb-card mb-piece"><div class="mb-card-img" style="--c1:#3B82F6;--c2:#1EBBE8"></div><div class="sk" style="--w:80%"></div><div class="sk sm" style="--w:50%"></div></div>
+                <div class="mb-card mb-piece"><div class="mb-card-img" style="--c1:#1EBBE8;--c2:#22D3A6"></div><div class="sk" style="--w:60%"></div><div class="sk sm" style="--w:45%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-chip chip-speed" data-depth="1.1">
+            <div class="chip-inner">
+              <svg class="ring" viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" class="ring-bg"/><circle cx="22" cy="22" r="18" class="ring-fg"/></svg>
+              <div><strong>98</strong><small>PageSpeed score</small></div>
+            </div>
+          </div>
+          <div class="float-chip chip-order" data-depth="1.6">
+            <div class="chip-inner">
+              <span class="chip-icon"><i class="bi bi-bag-check"></i></span>
+              <div><strong>New order · ₹2,499</strong><small>Paid via UPI · just now</small></div>
+            </div>
+          </div>
+          <div class="float-chip chip-growth" data-depth="0.8">
+            <div class="chip-inner">
+              <div><strong class="text-grad">+142%</strong><small>Enquiries this month</small></div>
+              <svg class="spark" viewBox="0 0 80 32"><polyline points="0,28 12,24 22,26 34,16 46,19 58,9 70,11 80,2" fill="none" stroke="url(#lwGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#services" class="scroll-cue" aria-label="Scroll to services"><span></span></a>
+</section>
+
+<!-- ============ TECH MARQUEE ============ -->
+<section class="marquee-section" aria-label="Technologies we use">
+  <p class="marquee-label" data-cfg="marquee.label">Built with modern, reliable technology</p>
+  <div class="marquee">
+    <div class="marquee-track" data-cfg-list="marquee">
+      <span><i class="bi bi-filetype-html"></i> HTML5</span>
+      <span><i class="bi bi-filetype-css"></i> CSS3</span>
+      <span><i class="bi bi-filetype-js"></i> JavaScript</span>
+      <span><i class="bi bi-bootstrap"></i> Bootstrap</span>
+      <span><i class="bi bi-code-slash"></i> React</span>
+      <span><i class="bi bi-lightning-charge"></i> Next.js</span>
+      <span><i class="bi bi-wordpress"></i> WordPress</span>
+      <span><i class="bi bi-bag"></i> Shopify</span>
+      <span><i class="bi bi-cart3"></i> WooCommerce</span>
+      <span><i class="bi bi-hdd-network"></i> Node.js</span>
+      <span><i class="bi bi-currency-rupee"></i> Razorpay</span>
+      <span><i class="bi bi-database"></i> Firebase</span>
+      <span><i class="bi bi-cloud-check"></i> Cloudflare</span>
+      <span><i class="bi bi-palette"></i> Figma</span>
+      <!-- duplicate for seamless loop -->
+      <span aria-hidden="true"><i class="bi bi-filetype-html"></i> HTML5</span>
+      <span aria-hidden="true"><i class="bi bi-filetype-css"></i> CSS3</span>
+      <span aria-hidden="true"><i class="bi bi-filetype-js"></i> JavaScript</span>
+      <span aria-hidden="true"><i class="bi bi-bootstrap"></i> Bootstrap</span>
+      <span aria-hidden="true"><i class="bi bi-code-slash"></i> React</span>
+      <span aria-hidden="true"><i class="bi bi-lightning-charge"></i> Next.js</span>
+      <span aria-hidden="true"><i class="bi bi-wordpress"></i> WordPress</span>
+      <span aria-hidden="true"><i class="bi bi-bag"></i> Shopify</span>
+      <span aria-hidden="true"><i class="bi bi-cart3"></i> WooCommerce</span>
+      <span aria-hidden="true"><i class="bi bi-hdd-network"></i> Node.js</span>
+      <span aria-hidden="true"><i class="bi bi-currency-rupee"></i> Razorpay</span>
+      <span aria-hidden="true"><i class="bi bi-database"></i> Firebase</span>
+      <span aria-hidden="true"><i class="bi bi-cloud-check"></i> Cloudflare</span>
+      <span aria-hidden="true"><i class="bi bi-palette"></i> Figma</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow" data-cfg="services.eyebrow">What we do</span>
+      <h2 class="section-title" data-cfg-rich="services.title">Everything your business needs <span class="text-grad">online.</span></h2>
+      <p class="section-lead" data-cfg="services.lead">Five focused services, one team. Click any card to see what's included, timelines and starting prices.</p>
+    </div>
+
+    <div class="bento">
+      <!-- 01 Business -->
+      <article class="svc-card spot svc-business" data-service="business" data-reveal tabindex="0" role="button" aria-label="Business Website: view details">
+        <span class="svc-num">01</span>
+        <div class="svc-text">
+          <div class="svc-icon"><i class="bi bi-window-sidebar"></i></div>
+          <h3 data-cfg="services.items.business.title">Business Website</h3>
+          <p data-cfg="services.items.business.short">A professional, mobile-first website that builds trust and turns visitors into enquiries.</p>
+          <ul class="svc-tags" data-cfg-list="svcTags" data-key="business"><li>Responsive</li><li>SEO-ready</li><li>WhatsApp chat</li></ul>
+          <span class="svc-more">Explore service <i class="bi bi-arrow-up-right"></i></span>
+        </div>
+        <div class="svc-visual vis-business" aria-hidden="true">
+          <div class="vb-window">
+            <div class="vb-bar"><i></i><i></i><i></i></div>
+            <div class="vb-hero"><span style="--w:70%"></span><span style="--w:50%"></span><b></b></div>
+            <div class="vb-row"><div></div><div></div><div></div></div>
+          </div>
+          <div class="vb-phone"><div class="vb-notch"></div><span style="--w:80%"></span><span style="--w:60%"></span><b></b><div class="vb-ph-img"></div></div>
+        </div>
+      </article>
+
+      <!-- 02 Store -->
+      <article class="svc-card spot svc-store" data-service="store" data-reveal tabindex="0" role="button" aria-label="Online Store: view details">
+        <span class="svc-num">02</span>
+        <div class="svc-text">
+          <div class="svc-icon"><i class="bi bi-bag-check"></i></div>
+          <h3 data-cfg="services.items.store.title">Online Store / E-commerce</h3>
+          <p data-cfg="services.items.store.short">Sell 24/7 with a fast store, secure checkout and UPI, card and net-banking payments.</p>
+          <ul class="svc-tags" data-cfg-list="svcTags" data-key="store"><li>Razorpay / UPI</li><li>Inventory</li><li>Orders</li></ul>
+          <span class="svc-more">Explore service <i class="bi bi-arrow-up-right"></i></span>
+        </div>
+        <div class="svc-visual vis-store" aria-hidden="true">
+          <div class="vs-grid">
+            <div class="vs-item"><div style="--c1:#5B45F5;--c2:#8B5CF6"></div><span></span><em>₹899</em></div>
+            <div class="vs-item"><div style="--c1:#3B82F6;--c2:#1EBBE8"></div><span></span><em>₹1,299</em></div>
+            <div class="vs-item"><div style="--c1:#1EBBE8;--c2:#22D3A6"></div><span></span><em>₹649</em></div>
+            <div class="vs-item"><div style="--c1:#8B5CF6;--c2:#EC4899"></div><span></span><em>₹2,199</em></div>
+          </div>
+          <div class="vs-cart"><i class="bi bi-cart3"></i><div><strong>3 items</strong><small>Checkout · ₹2,847</small></div><span class="vs-pay">Pay</span></div>
+        </div>
+      </article>
+
+      <!-- 03 Redesign -->
+      <article class="svc-card spot svc-redesign" data-service="redesign" data-reveal tabindex="0" role="button" aria-label="Redesign Existing Website: view details">
+        <span class="svc-num">03</span>
+        <div class="svc-text">
+          <div class="svc-icon"><i class="bi bi-magic"></i></div>
+          <h3 data-cfg="services.items.redesign.title">Redesign Existing Website</h3>
+          <p data-cfg="services.items.redesign.short">Turn an outdated, slow site into a modern, fast experience without losing your SEO.</p>
+          <ul class="svc-tags" data-cfg-list="svcTags" data-key="redesign" hidden></ul>
+          <span class="svc-more">Explore service <i class="bi bi-arrow-up-right"></i></span>
+        </div>
+        <div class="svc-visual vis-redesign" aria-hidden="true">
+          <div class="vr-old"><span>Welcome!!</span><i></i><i></i><i></i></div>
+          <i class="bi bi-arrow-right vr-arrow"></i>
+          <div class="vr-new"><span></span><span></span><b></b></div>
+        </div>
+      </article>
+
+      <!-- 04 Maintenance -->
+      <article class="svc-card spot svc-maint" data-service="maintenance" data-reveal tabindex="0" role="button" aria-label="Website Maintenance: view details">
+        <span class="svc-num">04</span>
+        <div class="svc-text">
+          <div class="svc-icon"><i class="bi bi-shield-check"></i></div>
+          <h3 data-cfg="services.items.maintenance.title">Website Maintenance</h3>
+          <p data-cfg="services.items.maintenance.short">Backups, security, updates and content changes, handled for you every month.</p>
+          <ul class="svc-tags" data-cfg-list="svcTags" data-key="maintenance" hidden></ul>
+          <span class="svc-more">Explore service <i class="bi bi-arrow-up-right"></i></span>
+        </div>
+        <div class="svc-visual vis-maint" aria-hidden="true">
+          <div class="vm-head"><span class="vm-dot"></span> All systems operational <strong>99.98%</strong></div>
+          <div class="vm-bars">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+      </article>
+
+      <!-- 05 Custom -->
+      <article class="svc-card spot svc-custom" data-service="custom" data-reveal tabindex="0" role="button" aria-label="Custom Technology Solution: view details">
+        <span class="svc-num">05</span>
+        <div class="svc-text">
+          <div class="svc-icon"><i class="bi bi-cpu"></i></div>
+          <h3 data-cfg="services.items.custom.title">Custom Technology Solution</h3>
+          <p data-cfg="services.items.custom.short">Booking systems, dashboards, portals, automations and integrations built around the way your business actually works.</p>
+          <ul class="svc-tags" data-cfg-list="svcTags" data-key="custom"><li>Web apps</li><li>Dashboards</li><li>APIs</li><li>Automation</li></ul>
+          <span class="svc-more">Explore service <i class="bi bi-arrow-up-right"></i></span>
+        </div>
+        <div class="svc-visual vis-custom" aria-hidden="true">
+          <div class="vc-term">
+            <div class="vb-bar"><i></i><i></i><i></i><small>automation.js</small></div>
+<pre><code><span class="k">const</span> order = <span class="k">await</span> <span class="f">razorpay</span>.<span class="f">verify</span>(payment);
+<span class="k">await</span> <span class="f">crm</span>.<span class="f">addCustomer</span>(order.customer);
+<span class="k">await</span> <span class="f">whatsapp</span>.<span class="f">send</span>(<span class="s">'Order confirmed ✓'</span>);
+<span class="c">// saved your team 15 hrs / week</span></code></pre>
+          </div>
+          <div class="vc-nodes">
+            <span class="n n1"><i class="bi bi-currency-rupee"></i></span>
+            <span class="n n2"><i class="bi bi-people"></i></span>
+            <span class="n n3"><i class="bi bi-whatsapp"></i></span>
+            <svg viewBox="0 0 200 120" preserveAspectRatio="none"><path d="M30 25 C 100 25, 100 60, 170 60 M30 95 C 100 95, 100 60, 170 60" fill="none" stroke="url(#lwGrad)" stroke-width="2" stroke-dasharray="5 6" class="vc-flow"/></svg>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Service detail modal -->
+<div class="modal fade lw-modal" id="serviceModal" tabindex="-1" aria-labelledby="smTitle" aria-hidden="true" data-lenis-prevent>
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <button type="button" class="icon-btn modal-close" data-bs-dismiss="modal" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+      <div class="modal-body">
+        <div class="sm-head">
+          <div class="svc-icon lg" id="smIcon"></div>
+          <div>
+            <span class="eyebrow" id="smTagline"></span>
+            <h3 id="smTitle"></h3>
+          </div>
+        </div>
+        <p class="sm-desc" id="smDesc"></p>
+        <div class="row g-4">
+          <div class="col-md-7">
+            <h4 class="sm-h">What you get</h4>
+            <ul class="check-list" id="smFeatures"></ul>
+          </div>
+          <div class="col-md-5">
+            <div class="sm-meta">
+              <div><small>Starting at</small><strong id="smPrice"></strong></div>
+              <div><small>Timeline</small><strong id="smTime"></strong></div>
+            </div>
+            <div class="sm-benefit"><i class="bi bi-lightbulb"></i><p id="smBenefit"></p></div>
+          </div>
+        </div>
+        <div class="sm-example">
+          <span class="sm-ex-label">Example project</span>
+          <div class="sm-ex-body"><strong id="smExName"></strong><span id="smExResult"></span></div>
+        </div>
+        <div class="sm-actions">
+          <button type="button" class="btn-lw" id="smQuoteBtn">Estimate my price <i class="bi bi-calculator"></i></button>
+          <a class="btn-ghost-lw" id="smWhatsApp" href="https://wa.me/919042702919" data-cfg-href="wa" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> Chat on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ WHY LYVORK ============ -->
+<section class="section section-alt" id="why">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5">
+        <div data-reveal>
+          <span class="eyebrow" data-cfg="why.eyebrow">Why lyvork</span>
+          <h2 class="section-title" data-cfg-rich="why.title">Small team. <span class="text-grad">Big results.</span></h2>
+          <p class="section-lead" data-cfg="why.lead">You work directly with the people who design and build your site. No middlemen, no templates passed off as custom, no surprise invoices.</p>
+        </div>
+        <div class="why-list" data-cfg-list="whyPoints">
+          <div class="why-item" data-reveal><i class="bi bi-phone"></i><div><strong>Mobile-first design</strong><span>Most of your customers are on phones, so that's where we design first.</span></div></div>
+          <div class="why-item" data-reveal><i class="bi bi-search"></i><div><strong>SEO-ready from day one</strong><span>Clean code, fast pages and proper meta tags help you get found on Google.</span></div></div>
+          <div class="why-item" data-reveal><i class="bi bi-currency-rupee"></i><div><strong>Transparent ₹ pricing</strong><span>Clear quotes up front. You know exactly what you pay for.</span></div></div>
+          <div class="why-item" data-reveal><i class="bi bi-key"></i><div><strong>You own everything</strong><span>Domain, code, content and accounts are all in your name.</span></div></div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="stats-grid"><div class="stats-dyn" data-cfg-list="stats">
+          <div class="stat-card spot" data-reveal="scale">
+            <i class="bi bi-trophy stat-icon"></i>
+            <div class="stat-num"><span class="counter" data-target="50" data-suffix="+">50+</span></div>
+            <p>Projects delivered</p>
+            <div class="stat-bar"><span style="--p:85%"></span></div>
+          </div>
+          <div class="stat-card spot" data-reveal="scale">
+            <i class="bi bi-emoji-smile stat-icon"></i>
+            <div class="stat-num"><span class="counter" data-target="98" data-suffix="%">98%</span></div>
+            <p>Client satisfaction</p>
+            <div class="stat-bar"><span style="--p:98%"></span></div>
+          </div>
+          <div class="stat-card spot" data-reveal="scale">
+            <i class="bi bi-stopwatch stat-icon"></i>
+            <div class="stat-num"><span class="counter" data-target="7" data-suffix=" days">7 days</span></div>
+            <p>Average launch time</p>
+            <div class="stat-bar"><span style="--p:70%"></span></div>
+          </div>
+          <div class="stat-card spot" data-reveal="scale">
+            <i class="bi bi-headset stat-icon"></i>
+            <div class="stat-num"><span class="counter" data-target="24" data-suffix="/7">24/7</span></div>
+            <p>Monitoring &amp; support</p>
+            <div class="stat-bar"><span style="--p:100%"></span></div>
+          </div>
+          </div>
+          <div class="stat-card stat-wide spot" data-reveal="scale">
+            <div class="score-rings" data-cfg-list="scores">
+              <div class="score"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" class="ring-bg"/><circle cx="22" cy="22" r="18" class="ring-fg" style="--v:.98"/></svg><b>98</b><small>Performance</small></div>
+              <div class="score"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" class="ring-bg"/><circle cx="22" cy="22" r="18" class="ring-fg" style="--v:1"/></svg><b>100</b><small>Accessibility</small></div>
+              <div class="score"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" class="ring-bg"/><circle cx="22" cy="22" r="18" class="ring-fg" style="--v:1"/></svg><b>100</b><small>Best practices</small></div>
+              <div class="score"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" class="ring-bg"/><circle cx="22" cy="22" r="18" class="ring-fg" style="--v:1"/></svg><b>100</b><small>SEO</small></div>
+            </div>
+            <p class="score-note"><i class="bi bi-lightning-charge"></i> <span data-cfg="why.scoresNote">Typical Google Lighthouse scores on lyvork sites</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section" id="process">
+  <div class="container">
+    <div class="section-head text-center mx-auto" data-reveal>
+      <span class="eyebrow" data-cfg="process.eyebrow">How we work</span>
+      <h2 class="section-title" data-cfg-rich="process.title">From idea to launch in <span class="text-grad">5 clear steps.</span></h2>
+      <p class="section-lead mx-auto" data-cfg="process.lead">A simple, transparent process. You always know what's happening and what's next.</p>
+    </div>
+
+    <div class="timeline" id="timeline" data-cfg-list="process">
+      <div class="tl-line" aria-hidden="true"><span class="tl-progress"></span></div>
+
+      <div class="tl-item">
+        <div class="tl-node"><span>01</span></div>
+        <div class="tl-card" data-reveal>
+          <span class="tl-time"><i class="bi bi-chat-dots"></i> Day 1</span>
+          <h3>Discuss</h3>
+          <p>A free 15-minute call to understand your business, your customers and your goals. You get a clear quote within 24 hours.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-node"><span>02</span></div>
+        <div class="tl-card" data-reveal>
+          <span class="tl-time"><i class="bi bi-palette"></i> Day 2–4</span>
+          <h3>Design</h3>
+          <p>We design the look and layout of your site. You review it, ask for changes, and approve before any code is written.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-node"><span>03</span></div>
+        <div class="tl-card" data-reveal>
+          <span class="tl-time"><i class="bi bi-code-slash"></i> Day 4–10</span>
+          <h3>Build</h3>
+          <p>We build a fast, secure, responsive site and share a live preview link so you can follow progress.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-node"><span>04</span></div>
+        <div class="tl-card" data-reveal>
+          <span class="tl-time"><i class="bi bi-rocket-takeoff"></i> Launch day</span>
+          <h3>Launch</h3>
+          <p>Domain, hosting, SSL, Google Analytics and Search Console are all set up. Your site goes live.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-node"><span>05</span></div>
+        <div class="tl-card" data-reveal>
+          <span class="tl-time"><i class="bi bi-arrow-repeat"></i> Ongoing</span>
+          <h3>Grow &amp; maintain</h3>
+          <p>Updates, backups, improvements and support on WhatsApp, so your website keeps working for you.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PORTFOLIO ============ -->
+<!-- NOTE: sample projects. Replace with real client work before launch. -->
+<section class="section section-alt" id="work">
+  <div class="container">
+    <div class="d-lg-flex align-items-end justify-content-between gap-4 mb-5">
+      <div class="section-head mb-4 mb-lg-0" data-reveal>
+        <span class="eyebrow" data-cfg="work.eyebrow">Selected work</span>
+        <h2 class="section-title" data-cfg-rich="work.title">Projects we're <span class="text-grad">proud of.</span></h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filter projects" data-reveal>
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" data-filter="business" aria-pressed="false">Business</button>
+        <button class="filter-btn" data-filter="store" aria-pressed="false">Store</button>
+        <button class="filter-btn" data-filter="redesign" aria-pressed="false">Redesign</button>
+        <button class="filter-btn" data-filter="custom" aria-pressed="false">Custom</button>
+      </div>
+    </div>
+
+    <div class="row g-4 portfolio-grid" id="portfolioGrid" data-cfg-list="portfolio">
+      <div class="col-md-6 col-lg-4 pf-item" data-cat="business">
+        <article class="pf-card" data-reveal>
+          <div class="pf-thumb" style="--c1:#0E9F6E;--c2:#84CC16">
+            <div class="pf-mock"><div class="pm-nav"><i></i><i></i><i></i></div><div class="pm-hero"><span style="--w:75%"></span><span style="--w:55%"></span><b></b></div><div class="pm-img"></div></div>
+            <div class="pf-overlay"><span><i class="bi bi-graph-up-arrow"></i> +64% appointment enquiries</span></div>
+          </div>
+          <div class="pf-body">
+            <span class="pf-cat">Business website</span>
+            <h3>Ayur Wellness Clinic</h3>
+            <p>Calm, trustworthy website with online appointment booking for an Ayurveda clinic.</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 pf-item" data-cat="store">
+        <article class="pf-card" data-reveal>
+          <div class="pf-thumb" style="--c1:#EC4899;--c2:#8B5CF6">
+            <div class="pf-mock"><div class="pm-nav"><i></i><i></i><i></i></div><div class="pm-products"><b></b><b></b><b></b><b></b><b></b><b></b></div></div>
+            <div class="pf-overlay"><span><i class="bi bi-graph-up-arrow"></i> ₹4.2L sales in 60 days</span></div>
+          </div>
+          <div class="pf-body">
+            <span class="pf-cat">Online store</span>
+            <h3>Urban Threads</h3>
+            <p>Fashion store with UPI checkout, size guides and WhatsApp order updates.</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 pf-item" data-cat="redesign">
+        <article class="pf-card" data-reveal>
+          <div class="pf-thumb" style="--c1:#1E3A8A;--c2:#3B82F6">
+            <div class="pf-mock"><div class="pm-nav"><i></i><i></i><i></i></div><div class="pm-hero center"><span style="--w:70%"></span><span style="--w:45%"></span><b></b></div><div class="pm-stats"><i></i><i></i><i></i></div></div>
+            <div class="pf-overlay"><span><i class="bi bi-speedometer2"></i> Load time 6.2s → 1.4s</span></div>
+          </div>
+          <div class="pf-body">
+            <span class="pf-cat">Redesign</span>
+            <h3>Kumar &amp; Co. Chartered Accountants</h3>
+            <p>A dated 2012 website rebuilt into a modern, fast and credible firm profile.</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 pf-item" data-cat="store">
+        <article class="pf-card" data-reveal>
+          <div class="pf-thumb" style="--c1:#16A34A;--c2:#1EBBE8">
+            <div class="pf-mock"><div class="pm-nav"><i></i><i></i><i></i></div><div class="pm-hero"><span style="--w:65%"></span><span style="--w:40%"></span><b></b></div><div class="pm-products small"><b></b><b></b><b></b></div></div>
+            <div class="pf-overlay"><span><i class="bi bi-arrow-repeat"></i> 38% repeat customers</span></div>
+          </div>
+          <div class="pf-body">
+            <span class="pf-cat">Online store</span>
+            <h3>GreenLeaf Organics</h3>
+            <p>Organic grocery store with subscriptions, pincode delivery checks and coupons.</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 pf-item" data-cat="custom">
+        <article class="pf-card" data-reveal>
+          <div class="pf-thumb" style="--c1:#5B45F5;--c2:#1EBBE8">
+            <div class="pf-mock dash"><div class="pm-side"><i></i><i></i><i></i><i></i></div><div class="pm-main"><div class="pm-kpis"><i></i><i></i><i></i></div><div class="pm-chart"><b style="--h:40%"></b><b style="--h:65%"></b><b style="--h:50%"></b><b style="--h:80%"></b><b style="--h:60%"></b><b style="--h:95%"></b></div></div></div>
+            <div class="pf-overlay"><span><i class="bi bi-clock"></i> 15+ hours saved every week</span></div>
+          </div>
+          <div class="pf-body">
+            <span class="pf-cat">Custom solution</span>
+            <h3>FleetTrack Logistics</h3>
+            <p>Live delivery dashboard that replaced five spreadsheets for a logistics team.</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 pf-item" data-cat="business redesign">
+        <article class="pf-card" data-reveal>
+          <div class="pf-thumb" style="--c1:#F59E0B;--c2:#EF4444">
+            <div class="pf-mock"><div class="pm-nav"><i></i><i></i><i></i></div><div class="pm-hero"><span style="--w:80%"></span><span style="--w:50%"></span><b></b></div><div class="pm-img"></div></div>
+            <div class="pf-overlay"><span><i class="bi bi-graph-up-arrow"></i> 3× admission enquiries</span></div>
+          </div>
+          <div class="pf-body">
+            <span class="pf-cat">Business · Redesign</span>
+            <h3>Little Steps Play School</h3>
+            <p>Bright, parent-friendly school website with an online admission enquiry form.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BEFORE / AFTER ============ -->
+<section class="section" id="redesign">
+  <div class="container">
+    <div class="section-head text-center mx-auto" data-reveal>
+      <span class="eyebrow" data-cfg="redesign.eyebrow">Redesign, visualised</span>
+      <h2 class="section-title" data-cfg-rich="redesign.title">Drag to see the <span class="text-grad">difference.</span></h2>
+      <p class="section-lead mx-auto" data-cfg="redesign.lead">The same business, before and after a lyvork redesign. Visitors decide whether to trust you in under a second.</p>
+    </div>
+
+    <div class="ba" id="ba" style="--pos:50%" data-reveal="scale">
+      <!-- AFTER (modern) -->
+      <div class="ba-pane ba-after" aria-hidden="true">
+        <div class="na-nav"><span class="na-logo">Kumar<b>&amp;Co.</b></span><span class="na-links"><i>Services</i><i>About</i><i>Insights</i></span><span class="na-btn">Book a consult</span></div>
+        <div class="na-hero">
+          <div>
+            <span class="na-pill">Chartered Accountants · Est. 1998</span>
+            <h4>Tax, audit &amp; advisory that <em>grows with you.</em></h4>
+            <p>Clear advice for founders, families and growing businesses.</p>
+            <div class="na-ctas"><span class="na-btn">Get started</span><span class="na-btn ghost">Our services</span></div>
+          </div>
+          <div class="na-card">
+            <small>Clients served</small><strong>1,200+</strong>
+            <div class="na-chart"><b style="--h:35%"></b><b style="--h:55%"></b><b style="--h:45%"></b><b style="--h:70%"></b><b style="--h:85%"></b></div>
+          </div>
+        </div>
+      </div>
+      <!-- BEFORE (old) -->
+      <div class="ba-pane ba-before" aria-hidden="true">
+        <div class="old-head">KUMAR &amp; CO. CHARTERED ACCOUNTANTS</div>
+        <div class="old-nav"><span>Home</span><span>About Us</span><span>Services</span><span>Gallery</span><span>Contact Us</span></div>
+        <div class="old-body">
+          <div class="old-side"><u>Quick Links</u><br><u>Income Tax</u><br><u>GST</u><br><u>Downloads</u><br><u>Notice Board</u></div>
+          <div class="old-main">
+            <h4>Welcome to Our Website!!!</h4>
+            <p>We are a firm of chartered accountants providing services in the field of income tax, GST, audit and many more. Please contact us for further details. Click <u>here</u> to know more about us.</p>
+            <div class="old-construct">⚠ This page is under construction ⚠</div>
+            <div class="old-counter">Visitors: 0 0 1 2 3 4</div>
+          </div>
+        </div>
+      </div>
+      <div class="ba-handle" aria-hidden="true"><span><i class="bi bi-arrow-left-right"></i></span></div>
+      <span class="ba-label l-before">Before</span>
+      <span class="ba-label l-after">After</span>
+      <input type="range" class="ba-range" id="baRange" min="0" max="100" value="50" aria-label="Compare the website before and after redesign">
+    </div>
+
+    <div class="ba-stats" data-reveal data-cfg-list="baStats">
+      <div><i class="bi bi-speedometer2"></i><strong>6.2s → 1.4s</strong><span>Page load time</span></div>
+      <div><i class="bi bi-arrow-down-right"></i><strong>−41%</strong><span>Bounce rate</span></div>
+      <div><i class="bi bi-graph-up-arrow"></i><strong>3.2×</strong><span>Client enquiries</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<!-- NOTE: sample testimonials. Replace with real client feedback before launch. -->
+<section class="section section-alt" id="testimonials">
+  <div class="container">
+    <div class="d-flex align-items-end justify-content-between gap-4 mb-5 flex-wrap">
+      <div class="section-head mb-0" data-reveal>
+        <span class="eyebrow" data-cfg="testimonials.eyebrow">Client love</span>
+        <h2 class="section-title" data-cfg-rich="testimonials.title">Don't just take <span class="text-grad">our word for it.</span></h2>
+      </div>
+      <div class="testi-nav" data-reveal>
+        <button class="icon-btn testi-prev" aria-label="Previous testimonial"><i class="bi bi-chevron-left"></i></button>
+        <button class="icon-btn testi-next" aria-label="Next testimonial"><i class="bi bi-chevron-right"></i></button>
+      </div>
+    </div>
+
+    <div class="swiper testi-swiper" data-reveal>
+      <div class="swiper-wrapper" data-cfg-list="testimonials">
+        <div class="swiper-slide"><figure class="testi-card">
+          <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <blockquote>"lyvork understood exactly what our clinic needed. The new website looks premium, loads instantly, and our appointment enquiries have nearly doubled."</blockquote>
+          <figcaption><span class="avatar" style="--c1:#5B45F5;--c2:#3B82F6">PR</span><div><strong>Dr. Priya Raman</strong><small>Founder, Ayur Wellness Clinic</small></div></figcaption>
+        </figure></div>
+        <div class="swiper-slide"><figure class="testi-card">
+          <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <blockquote>"We went from taking orders in Instagram DMs to a full online store with UPI payments in under three weeks. Orders now come in while we sleep."</blockquote>
+          <figcaption><span class="avatar" style="--c1:#EC4899;--c2:#8B5CF6">AM</span><div><strong>Arjun Mehta</strong><small>Co-founder, Urban Threads</small></div></figcaption>
+        </figure></div>
+        <div class="swiper-slide"><figure class="testi-card">
+          <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <blockquote>"Our old website was honestly embarrassing. The redesign is clean and fast, and clients actually compliment it now."</blockquote>
+          <figcaption><span class="avatar" style="--c1:#1E3A8A;--c2:#3B82F6">SK</span><div><strong>Suresh Kumar</strong><small>Partner, Kumar &amp; Co.</small></div></figcaption>
+        </figure></div>
+        <div class="swiper-slide"><figure class="testi-card">
+          <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <blockquote>"The maintenance plan is worth every rupee. Any change I need gets done the same day. I just send a message on WhatsApp."</blockquote>
+          <figcaption><span class="avatar" style="--c1:#16A34A;--c2:#1EBBE8">FN</span><div><strong>Fathima Nasreen</strong><small>Owner, GreenLeaf Organics</small></div></figcaption>
+        </figure></div>
+        <div class="swiper-slide"><figure class="testi-card">
+          <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <blockquote>"The custom dashboard replaced five spreadsheets. Our operations team saves hours every single week."</blockquote>
+          <figcaption><span class="avatar" style="--c1:#5B45F5;--c2:#1EBBE8">KS</span><div><strong>Karthik Subramanian</strong><small>Operations Head, FleetTrack Logistics</small></div></figcaption>
+        </figure></div>
+        <div class="swiper-slide"><figure class="testi-card">
+          <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <blockquote>"Parents find us on Google now. Admission enquiries through the website have tripled this year."</blockquote>
+          <figcaption><span class="avatar" style="--c1:#F59E0B;--c2:#EF4444">MI</span><div><strong>Meena Iyer</strong><small>Director, Little Steps Play School</small></div></figcaption>
+        </figure></div>
+      </div>
+      <div class="testi-pagination"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE CALCULATOR ============ -->
+<section class="section" id="quote">
+  <div class="container">
+    <div class="section-head text-center mx-auto" data-reveal>
+      <span class="eyebrow" data-cfg="quote.eyebrow">Instant estimate</span>
+      <h2 class="section-title" data-cfg-rich="quote.title">What will my website <span class="text-grad">cost?</span></h2>
+      <p class="section-lead mx-auto" data-cfg="quote.lead">Choose what you need and see a price range right away. No sign-up and no obligation.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <form class="quote-card" id="quoteForm" data-reveal onsubmit="return false">
+          <fieldset class="q-group">
+            <legend><span class="q-step">1</span> What do you need?</legend>
+            <div class="opt-grid" data-cfg-list="quoteServices">
+              <label class="opt-card"><input type="radio" name="service" value="business" checked><span><i class="bi bi-window-sidebar"></i>Business Website</span></label>
+              <label class="opt-card"><input type="radio" name="service" value="store"><span><i class="bi bi-bag-check"></i>Online Store</span></label>
+              <label class="opt-card"><input type="radio" name="service" value="redesign"><span><i class="bi bi-magic"></i>Redesign</span></label>
+              <label class="opt-card"><input type="radio" name="service" value="maintenance"><span><i class="bi bi-shield-check"></i>Maintenance</span></label>
+              <label class="opt-card"><input type="radio" name="service" value="custom"><span><i class="bi bi-cpu"></i>Custom Solution</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="q-group" data-show="business store redesign custom">
+            <legend><span class="q-step">2</span> <span id="pagesLabel">How many pages?</span> <output id="pagesOut" class="q-out">5</output></legend>
+            <input type="range" class="lw-range" id="pages" name="pages" min="1" max="25" value="5" aria-label="Number of pages">
+            <div class="range-scale"><span>1</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span></div>
+          </fieldset>
+
+          <fieldset class="q-group" data-show="store">
+            <legend><span class="q-step">2b</span> How many products?</legend>
+            <div class="seg" data-cfg-list="quoteProducts">
+              <label><input type="radio" name="products" value="0" checked><span>Up to 50</span></label>
+              <label><input type="radio" name="products" value="8000"><span>50 – 250</span></label>
+              <label><input type="radio" name="products" value="18000"><span>250+</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="q-group" data-show="maintenance">
+            <legend><span class="q-step">2</span> Choose a care plan</legend>
+            <div class="plan-grid" data-cfg-list="quotePlans">
+              <label class="plan-card"><input type="radio" name="plan" value="basic" checked><span><strong>Basic</strong><em>₹1,999<small>/mo</small></em><small>Backups, security, 2 updates/mo</small></span></label>
+              <label class="plan-card"><input type="radio" name="plan" value="growth"><span><b class="plan-pop">Popular</b><strong>Growth</strong><em>₹3,999<small>/mo</small></em><small>+ SEO checks, 6 updates/mo</small></span></label>
+              <label class="plan-card"><input type="radio" name="plan" value="pro"><span><strong>Pro</strong><em>₹6,999<small>/mo</small></em><small>Unlimited updates, priority support</small></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="q-group" data-show="business store redesign custom">
+            <legend><span class="q-step">3</span> Add features</legend>
+            <div class="chip-grid" data-cfg-list="quoteFeatures">
+              <label class="chip-check"><input type="checkbox" name="feature" value="payments"><span><i class="bi bi-credit-card"></i> Online payments (UPI)</span></label>
+              <label class="chip-check"><input type="checkbox" name="feature" value="booking"><span><i class="bi bi-calendar-check"></i> Booking / appointments</span></label>
+              <label class="chip-check"><input type="checkbox" name="feature" value="blog"><span><i class="bi bi-journal-text"></i> Blog / news</span></label>
+              <label class="chip-check"><input type="checkbox" name="feature" value="multilang"><span><i class="bi bi-translate"></i> Multi-language</span></label>
+              <label class="chip-check"><input type="checkbox" name="feature" value="seo"><span><i class="bi bi-search"></i> Advanced SEO</span></label>
+              <label class="chip-check"><input type="checkbox" name="feature" value="branding"><span><i class="bi bi-palette"></i> Logo &amp; branding</span></label>
+              <label class="chip-check"><input type="checkbox" name="feature" value="content"><span><i class="bi bi-pencil-square"></i> Copywriting</span></label>
+              <label class="chip-check"><input type="checkbox" name="feature" value="whatsapp" checked><span><i class="bi bi-whatsapp"></i> WhatsApp chat</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="q-group mb-0" data-show="business store redesign custom">
+            <legend><span class="q-step">4</span> How soon do you need it?</legend>
+            <div class="seg">
+              <label><input type="radio" name="speed" value="standard" checked><span>Standard</span></label>
+              <label><input type="radio" name="speed" value="express"><span data-cfg-list="expressLabel"><i class="bi bi-lightning-charge"></i> Express (+25%)</span></label>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+
+      <div class="col-lg-5">
+        <aside class="quote-summary" data-reveal aria-live="polite">
+          <span class="eyebrow">Your estimate</span>
+          <div class="q-total"><span id="qLow">₹0</span><span class="q-dash">–</span><span id="qHigh">₹0</span><small id="qPer"></small></div>
+          <ul class="q-break" id="qBreak"></ul>
+          <p class="q-note"><i class="bi bi-info-circle"></i> <span data-cfg="pricing.note">This is an estimate. We confirm the final price after a free 15-minute call. GST extra if applicable.</span></p>
+          <a class="btn-lw w-100 justify-content-center" id="qWhatsApp" href="https://wa.me/919042702919" data-cfg-href="wa" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> <span data-cfg="quote.waButton">Send this estimate on WhatsApp</span></a>
+          <a class="btn-ghost-lw w-100 justify-content-center mt-2" id="qEmail" href="mailto:adminlyvork@gmail.com"><i class="bi bi-envelope"></i> <span data-cfg="quote.emailButton">Email it to us</span></a>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section section-alt" id="faq">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <div class="faq-side" data-reveal>
+          <span class="eyebrow" data-cfg="faq.eyebrow">FAQ</span>
+          <h2 class="section-title" data-cfg-rich="faq.title">Questions? <span class="text-grad">Answered.</span></h2>
+          <p class="section-lead" data-cfg="faq.lead">Can't find what you're looking for? Message us. We usually reply within a couple of hours.</p>
+          <a href="https://wa.me/919042702919" data-cfg-href="wa" target="_blank" rel="noopener" class="btn-ghost-lw"><i class="bi bi-whatsapp"></i> <span data-cfg="faq.button">Ask on WhatsApp</span></a>
+        </div>
+      </div>
+      <div class="col-lg-8">
+        <div class="accordion lw-accordion" id="faqAcc" data-cfg-list="faq">
+          <div class="accordion-item" data-reveal>
+            <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#f1" aria-expanded="true" aria-controls="f1">How long does it take to build a website?</button></h3>
+            <div id="f1" class="accordion-collapse collapse show" data-bs-parent="#faqAcc"><div class="accordion-body">Most business websites go live in 7–10 days. Online stores take 2–3 weeks, and custom solutions take 3–8 weeks depending on scope. If you're in a hurry, express delivery is available.</div></div>
+          </div>
+          <div class="accordion-item" data-reveal>
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2" aria-expanded="false" aria-controls="f2">How much does a website cost?</button></h3>
+            <div id="f2" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Business websites start at ₹14,999, online stores at ₹34,999 and redesigns at ₹11,999. Use the <a href="#quote">instant estimate</a> above to get a price range for exactly what you need.</div></div>
+          </div>
+          <div class="accordion-item" data-reveal>
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3" aria-expanded="false" aria-controls="f3">Do I own my website and domain?</button></h3>
+            <div id="f3" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Yes, 100%. Your domain, hosting account, code and content are registered in your name. You're never locked in with us.</div></div>
+          </div>
+          <div class="accordion-item" data-reveal>
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4" aria-expanded="false" aria-controls="f4">Will my website work well on mobile phones?</button></h3>
+            <div id="f4" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Every lyvork site is designed mobile-first and tested on phones, tablets and desktops across Chrome, Safari, Edge and Firefox.</div></div>
+          </div>
+          <div class="accordion-item" data-reveal>
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f5" aria-expanded="false" aria-controls="f5">Can I update the website myself?</button></h3>
+            <div id="f5" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Yes. We can add a simple editor so you can change text, images and products yourself. Or pick a maintenance plan and just send us your changes on WhatsApp.</div></div>
+          </div>
+          <div class="accordion-item" data-reveal>
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f6" aria-expanded="false" aria-controls="f6">Do you help with domain, hosting and business email?</button></h3>
+            <div id="f6" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Yes. We set up your domain, hosting, SSL certificate and a professional email address such as you@yourbrand.in.</div></div>
+          </div>
+          <div class="accordion-item" data-reveal>
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f7" aria-expanded="false" aria-controls="f7">What are the payment terms?</button></h3>
+            <div id="f7" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Usually 50% to start and 50% before launch. We accept UPI, bank transfer and cards. Maintenance plans are billed monthly.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-5">
+        <div data-reveal>
+          <span class="eyebrow" data-cfg="contactSection.eyebrow">Contact</span>
+          <h2 class="section-title" data-cfg-rich="contactSection.title">Let's build something <span class="text-grad">great together.</span></h2>
+          <p class="section-lead" data-cfg="contactSection.lead">Tell us a little about your project. We'll reply within 24 hours with ideas and a clear quote.</p>
+        </div>
+        <div class="contact-cards">
+          <a class="contact-card spot" href="https://wa.me/919042702919" data-cfg-href="wa" target="_blank" rel="noopener" data-reveal>
+            <span class="cc-icon wa"><i class="bi bi-whatsapp"></i></span>
+            <div><small data-cfg="contactSection.waLabel">WhatsApp (fastest)</small><strong data-cfg="contact.phoneDisplay">+91 90427 02919</strong></div>
+            <i class="bi bi-arrow-up-right cc-arrow"></i>
+          </a>
+          <a class="contact-card spot" href="mailto:adminlyvork@gmail.com" data-cfg-href="mail" data-reveal>
+            <span class="cc-icon"><i class="bi bi-envelope"></i></span>
+            <div><small data-cfg="contactSection.emailLabel">Email</small><strong data-cfg="contact.email">adminlyvork@gmail.com</strong></div>
+            <i class="bi bi-arrow-up-right cc-arrow"></i>
+          </a>
+          <div class="contact-card" data-reveal>
+            <span class="cc-icon"><i class="bi bi-clock"></i></span>
+            <div><small data-cfg="contactSection.hoursLabel">Working hours</small><strong data-cfg="contact.hours">Mon–Sat · 9 AM – 8 PM IST</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <form class="contact-form needs-validation" id="contactForm" action="https://api.web3forms.com/submit" method="POST" novalidate data-reveal>
+          <!-- Get a free key at https://web3forms.com (enter adminlyvork@gmail.com) and paste it below -->
+          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+          <input type="hidden" name="subject" value="New project enquiry from lyvork website">
+          <input type="hidden" name="from_name" value="lyvork website">
+          <input type="checkbox" name="botcheck" class="d-none" tabindex="-1" autocomplete="off">
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="lw-field">
+                <input type="text" class="form-control" id="cName" name="name" placeholder=" " required autocomplete="name">
+                <label for="cName">Your name</label>
+                <div class="invalid-feedback">Please tell us your name.</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="lw-field">
+                <input type="tel" class="form-control" id="cPhone" name="phone" placeholder=" " required pattern="[0-9+\s\-]{8,16}" autocomplete="tel">
+                <label for="cPhone">Phone / WhatsApp</label>
+                <div class="invalid-feedback">Please enter a valid phone number.</div>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="lw-field">
+                <input type="email" class="form-control" id="cEmail" name="email" placeholder=" " required autocomplete="email">
+                <label for="cEmail">Email address</label>
+                <div class="invalid-feedback">Please enter a valid email.</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="lw-field">
+                <select class="form-select" id="cService" name="service" required data-cfg-list="contactServices">
+                  <option value="" selected disabled></option>
+                  <option value="Business Website">Business Website</option>
+                  <option value="Online Store / E-commerce">Online Store / E-commerce</option>
+                  <option value="Redesign Existing Website">Redesign Existing Website</option>
+                  <option value="Website Maintenance">Website Maintenance</option>
+                  <option value="Custom Technology Solution">Custom Technology Solution</option>
+                  <option value="Not sure yet">Not sure yet</option>
+                </select>
+                <label for="cService">Service needed</label>
+                <div class="invalid-feedback">Please choose a service.</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="lw-field">
+                <select class="form-select" id="cBudget" name="budget" data-cfg-list="budgets">
+                  <option value="" selected></option>
+                  <option>Under ₹15,000</option>
+                  <option>₹15,000 – ₹35,000</option>
+                  <option>₹35,000 – ₹75,000</option>
+                  <option>₹75,000+</option>
+                  <option>Not sure yet</option>
+                </select>
+                <label for="cBudget">Budget (optional)</label>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="lw-field">
+                <textarea class="form-control" id="cMsg" name="message" placeholder=" " rows="4" required></textarea>
+                <label for="cMsg">Tell us about your project</label>
+                <div class="invalid-feedback">A short description helps us prepare.</div>
+              </div>
+            </div>
+            <div class="col-12 d-flex flex-wrap align-items-center gap-3 justify-content-between">
+              <small class="form-note"><i class="bi bi-shield-lock"></i> <span data-cfg="contactSection.privacyNote">We never share your details.</span></small>
+              <button type="submit" class="btn-lw btn-lg-lw" id="cSubmit" data-magnetic>
+                <span class="btn-label"><span data-cfg="contactSection.submit">Send message</span> <i class="bi bi-send"></i></span>
+                <span class="btn-loading"><span class="spinner-border spinner-border-sm"></span> Sending…</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-success" id="formSuccess" role="status">
+            <div class="fs-icon"><i class="bi bi-check2"></i></div>
+            <h3 data-cfg="contactSection.successTitle">Message sent!</h3>
+            <p data-cfg="contactSection.successText">Thanks for reaching out. We'll get back to you within 24 hours, usually much sooner.</p>
+            <button type="button" class="btn-ghost-lw" id="formReset">Send another message</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="cta-band-wrap">
+  <div class="container">
+    <div class="cta-band" data-reveal="scale">
+      <svg class="cta-mark" aria-hidden="true"><use href="#lw-mark"/></svg>
+      <h2 data-cfg="cta.title">Ready to grow your business online?</h2>
+      <p data-cfg="cta.text">Get a free consultation and a clear, fixed quote within 24 hours.</p>
+      <div class="d-flex flex-wrap gap-3 justify-content-center">
+        <a href="#contact" class="btn-white" data-magnetic><span data-cfg="cta.button">Start your project</span> <i class="bi bi-arrow-up-right"></i></a>
+        <a href="https://wa.me/919042702919" data-cfg-href="wa" target="_blank" rel="noopener" class="btn-outline-white"><i class="bi bi-whatsapp"></i> <span data-cfg="cta.waButton">WhatsApp us</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <a class="brand" href="#top">
+          <svg class="brand-mark" aria-hidden="true"><use href="#lw-mark"/></svg>
+          <span class="brand-word" data-cfg="brand.name">lyvork</span>
+        </a>
+        <p class="footer-about" data-cfg="brand.footerAbout">Modern websites, online stores and custom technology for growing businesses. Designed and built in India.</p>
+        <!-- Social links are set in the admin editor (General tab) -->
+        <div class="socials">
+          <a href="#" aria-label="Instagram" data-cfg-href="social.instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn" data-cfg-href="social.linkedin"><i class="bi bi-linkedin"></i></a>
+          <a href="#" aria-label="X (Twitter)" data-cfg-href="social.x"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" aria-label="Facebook" data-cfg-href="social.facebook"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2 offset-lg-1">
+        <h4>Services</h4>
+        <ul data-cfg-list="footerServices">
+          <li><a href="#services" data-open-service="business">Business Website</a></li>
+          <li><a href="#services" data-open-service="store">Online Store</a></li>
+          <li><a href="#services" data-open-service="redesign">Redesign</a></li>
+          <li><a href="#services" data-open-service="maintenance">Maintenance</a></li>
+          <li><a href="#services" data-open-service="custom">Custom Tech</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#why">Why <span data-cfg="brand.name">lyvork</span></a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#quote">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h4>Get in touch</h4>
+        <ul class="footer-contact">
+          <li><a href="https://wa.me/919042702919" data-cfg-href="wa" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> <span data-cfg="contact.phoneDisplay">+91 90427 02919</span></a></li>
+          <li><a href="mailto:adminlyvork@gmail.com" data-cfg-href="mail"><i class="bi bi-envelope"></i> <span data-cfg="contact.email">adminlyvork@gmail.com</span></a></li>
+          <li><span><i class="bi bi-geo-alt"></i> <span data-cfg="contact.location">India · Serving clients worldwide</span></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> <span data-cfg="brand.name">lyvork</span>. <span data-cfg="brand.copyright">All rights reserved.</span></span>
+      <span class="footer-meta"><span data-cfg-rich="brand.crafted">Crafted with <i class="bi bi-heart-fill"></i> in India</span> <a href="admin/login.html" class="footer-admin" rel="nofollow" data-admin-portal data-portal-caption="Opening admin console…"><i class="bi bi-lock"></i> Admin</a></span>
+    </div>
+  </div>
+  <div class="footer-word" aria-hidden="true" data-cfg="brand.name">lyvork</div>
+</footer>
+
+<!-- Floating actions -->
+<a class="fab-whatsapp" href="https://wa.me/919042702919?text=Hi%20lyvork!%20I%27d%20like%20to%20discuss%20a%20website." data-cfg-href="wa" data-wa-text="contact.waGreeting" target="_blank" rel="noopener" aria-label="Chat with lyvork on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" class="tt-bg"/><circle cx="24" cy="24" r="21" class="tt-fg" id="toTopRing"/></svg>
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="assets/js/portal.js"></script>
+<script src="assets/js/firebase-config.js"></script>
+<script src="assets/js/site-content.js"></script>
+<script src="assets/js/content-store.js"></script>
+<script src="assets/js/content-loader.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
